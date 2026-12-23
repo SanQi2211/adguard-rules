@@ -6,3 +6,4 @@
 ||metrics.miui.com^
 ||ad.xiaomi.com^
 ||ad.mi.com^
+||sdkconfig.ad.intl.xiaomi.com^$important
