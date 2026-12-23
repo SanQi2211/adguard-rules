@@ -1,0 +1,8 @@
+! Personal AdGuard Blocklist
+! Updated: 2025-12-18
+||adv.sec.miui.com^
+||tracking.miui.com^
+||data.mistat.xiaomi.com^
+||metrics.miui.com^
+||ad.xiaomi.com^
+||ad.mi.com^

@@ -1,0 +1,17 @@
+! Personal AdGuard Allowlist
+! Updated: 2025-12-18
+
+@@||abandon.wang^
+@@||*.abandon.wang^
+@@||cnb.cool^
+@@||*.cnb.cool^
+@@||oray.com^
+@@||*.oray.com^
+@@||creditpay.meituan.com^
+! 米家
+@@||mi.com^
+@@||xiaomi.com^
+@@||miot-spec.com^
+@@||mijia.cloud^
+@@||api.io.mi.com^
+@@||miwifi.com^
